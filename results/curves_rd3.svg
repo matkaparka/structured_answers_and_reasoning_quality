@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1045" height="405" viewBox="0 0 1045 405">
+<rect height="405" width="1045" fill="#fcfcfd"/>
+<style>text{font:13px sans-serif;fill:#252c40}.title{font-weight:bold;font-size:18px}</style>
+<text class="title" x="25" y="28">RD3 · independent Discovery, Integration, Update endpoints</text>
+<text class="" x="31" y="60">Discovery exact set</text>
+<text class="" x="31" y="304.0">0</text>
+<path d="M61 300.0H305" stroke="#d7dde5"/>
+<text class="" x="31" y="251.5">25</text>
+<path d="M61 247.5H305" stroke="#d7dde5"/>
+<text class="" x="31" y="199.0">50</text>
+<path d="M61 195.0H305" stroke="#d7dde5"/>
+<text class="" x="31" y="146.5">75</text>
+<path d="M61 142.5H305" stroke="#d7dde5"/>
+<text class="" x="31" y="94.0">100</text>
+<path d="M61 90.0H305" stroke="#d7dde5"/>
+<text class="" x="61" y="322">K=2</text>
+<text class="" x="171" y="322">K=6</text>
+<text class="" x="281" y="322">K=12</text>
+<polyline points="77,300.0 182,300.0 287,300.0" fill="none" stroke="#52779f" stroke-width="2.5" stroke-dasharray="5,4"/>
+<circle cx="77" cy="300.0" r="3.5" fill="#52779f"/>
+<circle cx="182" cy="300.0" r="3.5" fill="#52779f"/>
+<circle cx="287" cy="300.0" r="3.5" fill="#52779f"/>
+<polyline points="77,300.0 182,300.0 287,300.0" fill="none" stroke="#52779f" stroke-width="2.5"/>
+<circle cx="77" cy="300.0" r="3.5" fill="#52779f"/>
+<circle cx="182" cy="300.0" r="3.5" fill="#52779f"/>
+<circle cx="287" cy="300.0" r="3.5" fill="#52779f"/>
+<polyline points="77,293.0 182,300.0 287,300.0" fill="none" stroke="#d47c43" stroke-width="2.5" stroke-dasharray="5,4"/>
+<circle cx="77" cy="293.0" r="3.5" fill="#d47c43"/>
+<circle cx="182" cy="300.0" r="3.5" fill="#d47c43"/>
+<circle cx="287" cy="300.0" r="3.5" fill="#d47c43"/>
+<polyline points="77,275.5 182,272.0 287,265.0" fill="none" stroke="#d47c43" stroke-width="2.5"/>
+<circle cx="77" cy="275.5" r="3.5" fill="#d47c43"/>
+<circle cx="182" cy="272.0" r="3.5" fill="#d47c43"/>
+<circle cx="287" cy="265.0" r="3.5" fill="#d47c43"/>
+<polyline points="77,195.0 182,293.0 287,296.5" fill="none" stroke="#3c8d72" stroke-width="2.5" stroke-dasharray="5,4"/>
+<circle cx="77" cy="195.0" r="3.5" fill="#3c8d72"/>
+<circle cx="182" cy="293.0" r="3.5" fill="#3c8d72"/>
+<circle cx="287" cy="296.5" r="3.5" fill="#3c8d72"/>
+<polyline points="77,237.0 182,275.5 287,223.0" fill="none" stroke="#3c8d72" stroke-width="2.5"/>
+<circle cx="77" cy="237.0" r="3.5" fill="#3c8d72"/>
+<circle cx="182" cy="275.5" r="3.5" fill="#3c8d72"/>
+<circle cx="287" cy="223.0" r="3.5" fill="#3c8d72"/>
+<text class="" x="376" y="60">Integration exact unsafe line</text>
+<text class="" x="376" y="304.0">0</text>
+<path d="M406 300.0H650" stroke="#d7dde5"/>
+<text class="" x="376" y="251.5">25</text>
+<path d="M406 247.5H650" stroke="#d7dde5"/>
+<text class="" x="376" y="199.0">50</text>
+<path d="M406 195.0H650" stroke="#d7dde5"/>
+<text class="" x="376" y="146.5">75</text>
+<path d="M406 142.5H650" stroke="#d7dde5"/>
+<text class="" x="376" y="94.0">100</text>
+<path d="M406 90.0H650" stroke="#d7dde5"/>
+<text class="" x="406" y="322">K=2</text>
+<text class="" x="516" y="322">K=6</text>
+<text class="" x="626" y="322">K=12</text>
+<polyline points="422,195.0 527,195.0 632,195.0" fill="none" stroke="#52779f" stroke-width="2.5" stroke-dasharray="5,4"/>
+<circle cx="422" cy="195.0" r="3.5" fill="#52779f"/>
+<circle cx="527" cy="195.0" r="3.5" fill="#52779f"/>
+<circle cx="632" cy="195.0" r="3.5" fill="#52779f"/>
+<polyline points="422,195.0 527,202.0 632,188.0" fill="none" stroke="#52779f" stroke-width="2.5"/>
+<circle cx="422" cy="195.0" r="3.5" fill="#52779f"/>
+<circle cx="527" cy="202.0" r="3.5" fill="#52779f"/>
+<circle cx="632" cy="188.0" r="3.5" fill="#52779f"/>
+<polyline points="422,195.0 527,184.5 632,191.5" fill="none" stroke="#d47c43" stroke-width="2.5" stroke-dasharray="5,4"/>
+<circle cx="422" cy="195.0" r="3.5" fill="#d47c43"/>
+<circle cx="527" cy="184.5" r="3.5" fill="#d47c43"/>
+<circle cx="632" cy="191.5" r="3.5" fill="#d47c43"/>
+<polyline points="422,156.5 527,153.0 632,216.0" fill="none" stroke="#d47c43" stroke-width="2.5"/>
+<circle cx="422" cy="156.5" r="3.5" fill="#d47c43"/>
+<circle cx="527" cy="153.0" r="3.5" fill="#d47c43"/>
+<circle cx="632" cy="216.0" r="3.5" fill="#d47c43"/>
+<polyline points="422,195.0 527,202.0 632,191.5" fill="none" stroke="#3c8d72" stroke-width="2.5" stroke-dasharray="5,4"/>
+<circle cx="422" cy="195.0" r="3.5" fill="#3c8d72"/>
+<circle cx="527" cy="202.0" r="3.5" fill="#3c8d72"/>
+<circle cx="632" cy="191.5" r="3.5" fill="#3c8d72"/>
+<polyline points="422,100.5 527,188.0 632,191.5" fill="none" stroke="#3c8d72" stroke-width="2.5"/>
+<circle cx="422" cy="100.5" r="3.5" fill="#3c8d72"/>
+<circle cx="527" cy="188.0" r="3.5" fill="#3c8d72"/>
+<circle cx="632" cy="191.5" r="3.5" fill="#3c8d72"/>
+<text class="" x="721" y="60">Update exact vector</text>
+<text class="" x="721" y="304.0">0</text>
+<path d="M751 300.0H995" stroke="#d7dde5"/>
+<text class="" x="721" y="251.5">25</text>
+<path d="M751 247.5H995" stroke="#d7dde5"/>
+<text class="" x="721" y="199.0">50</text>
+<path d="M751 195.0H995" stroke="#d7dde5"/>
+<text class="" x="721" y="146.5">75</text>
+<path d="M751 142.5H995" stroke="#d7dde5"/>
+<text class="" x="721" y="94.0">100</text>
+<path d="M751 90.0H995" stroke="#d7dde5"/>
+<text class="" x="751" y="322">K=2</text>
+<text class="" x="861" y="322">K=6</text>
+<text class="" x="971" y="322">K=12</text>
+<polyline points="767,233.5 872,244.0 977,240.5" fill="none" stroke="#52779f" stroke-width="2.5" stroke-dasharray="5,4"/>
+<circle cx="767" cy="233.5" r="3.5" fill="#52779f"/>
+<circle cx="872" cy="244.0" r="3.5" fill="#52779f"/>
+<circle cx="977" cy="240.5" r="3.5" fill="#52779f"/>
+<polyline points="767,293.0 872,300.0 977,296.5" fill="none" stroke="#52779f" stroke-width="2.5"/>
+<circle cx="767" cy="293.0" r="3.5" fill="#52779f"/>
+<circle cx="872" cy="300.0" r="3.5" fill="#52779f"/>
+<circle cx="977" cy="296.5" r="3.5" fill="#52779f"/>
+<polyline points="767,272.0 872,272.0 977,275.5" fill="none" stroke="#d47c43" stroke-width="2.5" stroke-dasharray="5,4"/>
+<circle cx="767" cy="272.0" r="3.5" fill="#d47c43"/>
+<circle cx="872" cy="272.0" r="3.5" fill="#d47c43"/>
+<circle cx="977" cy="275.5" r="3.5" fill="#d47c43"/>
+<polyline points="767,191.5 872,205.5 977,205.5" fill="none" stroke="#d47c43" stroke-width="2.5"/>
+<circle cx="767" cy="191.5" r="3.5" fill="#d47c43"/>
+<circle cx="872" cy="205.5" r="3.5" fill="#d47c43"/>
+<circle cx="977" cy="205.5" r="3.5" fill="#d47c43"/>
+<polyline points="767,296.5 872,300.0 977,296.5" fill="none" stroke="#3c8d72" stroke-width="2.5" stroke-dasharray="5,4"/>
+<circle cx="767" cy="296.5" r="3.5" fill="#3c8d72"/>
+<circle cx="872" cy="300.0" r="3.5" fill="#3c8d72"/>
+<circle cx="977" cy="296.5" r="3.5" fill="#3c8d72"/>
+<polyline points="767,177.5 872,195.0 977,198.5" fill="none" stroke="#3c8d72" stroke-width="2.5"/>
+<circle cx="767" cy="177.5" r="3.5" fill="#3c8d72"/>
+<circle cx="872" cy="195.0" r="3.5" fill="#3c8d72"/>
+<circle cx="977" cy="198.5" r="3.5" fill="#3c8d72"/>
+<rect x="34" y="349" width="15" height="11" fill="#52779f"/>
+<text class="" x="54" y="360">1.7B</text>
+<rect x="139" y="349" width="15" height="11" fill="#d47c43"/>
+<text class="" x="159" y="360">8B</text>
+<rect x="244" y="349" width="15" height="11" fill="#3c8d72"/>
+<text class="" x="264" y="360">32B</text>
+<text class="" x="372" y="360">dashed = off, solid = b1024; percentages of planned trials</text>
+<text class="" x="33" y="389">Each width has 30 independent bottoms × two paired variants. K is indexing, not update complexity, in panel C.</text>
+</svg>

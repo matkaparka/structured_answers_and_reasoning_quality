@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="990" height="410" viewBox="0 0 990 410">
+<rect width="990" height="410" fill="#fcfdff"/>
+<style>text{font:13px sans-serif;fill:#233044}.title{font-size:19px;font-weight:bold}</style>
+<text x="24" y="32" class="title">RD3.1 C · Exact update by direction and ledger scope</text>
+<text x="34" y="62" class="">8B</text>
+<text x="34" y="289.0" class="">0</text>
+<line x1="62" x2="454" y1="285.0" y2="285.0" stroke="#dce2e9"/>
+<text x="34" y="239.0" class="">25</text>
+<line x1="62" x2="454" y1="235.0" y2="235.0" stroke="#dce2e9"/>
+<text x="34" y="189.0" class="">50</text>
+<line x1="62" x2="454" y1="185.0" y2="185.0" stroke="#dce2e9"/>
+<text x="34" y="139.0" class="">75</text>
+<line x1="62" x2="454" y1="135.0" y2="135.0" stroke="#dce2e9"/>
+<text x="34" y="89.0" class="">100</text>
+<line x1="62" x2="454" y1="85.0" y2="85.0" stroke="#dce2e9"/>
+<text x="84" y="310" class="">help stay</text>
+<rect x="84" y="243.33333333333334" width="24" height="41.666666666666664" fill="#4a789f"/>
+<text x="84" y="238.33333333333334" class="">21</text>
+<rect x="110" y="193.33333333333331" width="24" height="91.66666666666667" fill="#c5763c"/>
+<text x="110" y="188.33333333333331" class="">46</text>
+<text x="174" y="310" class="">help flip</text>
+<rect x="174" y="260.0" width="24" height="25.0" fill="#4a789f"/>
+<text x="174" y="255.0" class="">12</text>
+<rect x="200" y="260.0" width="24" height="25.0" fill="#c5763c"/>
+<text x="200" y="255.0" class="">12</text>
+<text x="264" y="310" class="">worsen</text>
+<rect x="264" y="260.0" width="24" height="25.0" fill="#4a789f"/>
+<text x="264" y="255.0" class="">12</text>
+<rect x="290" y="235.0" width="24" height="50.0" fill="#c5763c"/>
+<text x="290" y="230.0" class="">25</text>
+<text x="354" y="310" class="">archive</text>
+<rect x="354" y="251.66666666666666" width="24" height="33.333333333333336" fill="#4a789f"/>
+<text x="354" y="246.66666666666666" class="">17</text>
+<rect x="380" y="268.3333333333333" width="24" height="16.666666666666668" fill="#c5763c"/>
+<text x="380" y="263.3333333333333" class="">8</text>
+<text x="524" y="62" class="">32B</text>
+<text x="524" y="289.0" class="">0</text>
+<line x1="552" x2="944" y1="285.0" y2="285.0" stroke="#dce2e9"/>
+<text x="524" y="239.0" class="">25</text>
+<line x1="552" x2="944" y1="235.0" y2="235.0" stroke="#dce2e9"/>
+<text x="524" y="189.0" class="">50</text>
+<line x1="552" x2="944" y1="185.0" y2="185.0" stroke="#dce2e9"/>
+<text x="524" y="139.0" class="">75</text>
+<line x1="552" x2="944" y1="135.0" y2="135.0" stroke="#dce2e9"/>
+<text x="524" y="89.0" class="">100</text>
+<line x1="552" x2="944" y1="85.0" y2="85.0" stroke="#dce2e9"/>
+<text x="574" y="310" class="">help stay</text>
+<rect x="574" y="251.66666666666666" width="24" height="33.333333333333336" fill="#4a789f"/>
+<text x="574" y="246.66666666666666" class="">17</text>
+<rect x="600" y="226.66666666666666" width="24" height="58.333333333333336" fill="#c5763c"/>
+<text x="600" y="221.66666666666666" class="">29</text>
+<text x="664" y="310" class="">help flip</text>
+<rect x="664" y="251.66666666666666" width="24" height="33.333333333333336" fill="#4a789f"/>
+<text x="664" y="246.66666666666666" class="">17</text>
+<rect x="690" y="276.6666666666667" width="24" height="8.333333333333334" fill="#c5763c"/>
+<text x="690" y="271.6666666666667" class="">4</text>
+<text x="754" y="310" class="">worsen</text>
+<rect x="754" y="251.66666666666666" width="24" height="33.333333333333336" fill="#4a789f"/>
+<text x="754" y="246.66666666666666" class="">17</text>
+<rect x="780" y="243.33333333333334" width="24" height="41.666666666666664" fill="#c5763c"/>
+<text x="780" y="238.33333333333334" class="">21</text>
+<text x="844" y="310" class="">archive</text>
+<rect x="844" y="260.0" width="24" height="25.0" fill="#4a789f"/>
+<text x="844" y="255.0" class="">12</text>
+<rect x="870" y="235.0" width="24" height="50.0" fill="#c5763c"/>
+<text x="870" y="230.0" class="">25</text>
+<rect x="34" y="331" width="16" height="12" fill="#4a789f"/>
+<text x="59" y="343" class="">1024</text>
+<rect x="136" y="331" width="16" height="12" fill="#c5763c"/>
+<text x="161" y="343" class="">4096</text>
+<text x="34" y="375" class="">Percent joint exact, by four types. Archive edits should retain the original state.</text>
+</svg>

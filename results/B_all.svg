@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1090" height="410" viewBox="0 0 1090 410">
+<rect width="1090" height="410" fill="#fcfdff"/>
+<style>text{font:13px sans-serif;fill:#233044}.title{font-size:19px;font-weight:bold}</style>
+<text x="24" y="32" class="title">RD3.1 B · all structure: exact quantities, joint, thinking cap</text>
+<text x="34" y="62" class="">both quantities exact</text>
+<text x="34" y="298.0" class="">0</text>
+<line x1="62" x2="341" y1="294.0" y2="294.0" stroke="#dce2e9"/>
+<text x="34" y="245.75" class="">25</text>
+<line x1="62" x2="341" y1="241.75" y2="241.75" stroke="#dce2e9"/>
+<text x="34" y="193.5" class="">50</text>
+<line x1="62" x2="341" y1="189.5" y2="189.5" stroke="#dce2e9"/>
+<text x="34" y="141.25" class="">75</text>
+<line x1="62" x2="341" y1="137.25" y2="137.25" stroke="#dce2e9"/>
+<text x="34" y="89.0" class="">100</text>
+<line x1="62" x2="341" y1="85.0" y2="85.0" stroke="#dce2e9"/>
+<text x="90" y="317" class="">K=2</text>
+<text x="194" y="317" class="">K=6</text>
+<text x="298" y="317" class="">K=12</text>
+<polyline points="100,276.5833333333333 203,289.6458333333333 306,294.0" fill="none" stroke="#4a789f" stroke-width="2.5" stroke-dasharray="5,4"/>
+<circle cx="100" cy="276.5833333333333" r="3.5" fill="#4a789f"/>
+<circle cx="203" cy="289.6458333333333" r="3.5" fill="#4a789f"/>
+<circle cx="306" cy="294.0" r="3.5" fill="#4a789f"/>
+<polyline points="100,272.2291666666667 203,280.9375 306,276.5833333333333" fill="none" stroke="#4a789f" stroke-width="2.5"/>
+<circle cx="100" cy="272.2291666666667" r="3.5" fill="#4a789f"/>
+<circle cx="203" cy="280.9375" r="3.5" fill="#4a789f"/>
+<circle cx="306" cy="276.5833333333333" r="3.5" fill="#4a789f"/>
+<polyline points="306,267.875" fill="none" stroke="#4a789f" stroke-width="2.5" stroke-dasharray="2,2"/>
+<circle cx="306" cy="267.875" r="3.5" fill="#4a789f"/>
+<polyline points="100,263.5208333333333 203,285.2916666666667 306,289.6458333333333" fill="none" stroke="#c5763c" stroke-width="2.5" stroke-dasharray="5,4"/>
+<circle cx="100" cy="263.5208333333333" r="3.5" fill="#c5763c"/>
+<circle cx="203" cy="285.2916666666667" r="3.5" fill="#c5763c"/>
+<circle cx="306" cy="289.6458333333333" r="3.5" fill="#c5763c"/>
+<polyline points="100,259.1666666666667 203,276.5833333333333 306,272.2291666666667" fill="none" stroke="#c5763c" stroke-width="2.5"/>
+<circle cx="100" cy="259.1666666666667" r="3.5" fill="#c5763c"/>
+<circle cx="203" cy="276.5833333333333" r="3.5" fill="#c5763c"/>
+<circle cx="306" cy="272.2291666666667" r="3.5" fill="#c5763c"/>
+<polyline points="" fill="none" stroke="#c5763c" stroke-width="2.5" stroke-dasharray="2,2"/>
+<text x="388" y="62" class="">line and quantities exact</text>
+<text x="388" y="298.0" class="">0</text>
+<line x1="416" x2="695" y1="294.0" y2="294.0" stroke="#dce2e9"/>
+<text x="388" y="245.75" class="">25</text>
+<line x1="416" x2="695" y1="241.75" y2="241.75" stroke="#dce2e9"/>
+<text x="388" y="193.5" class="">50</text>
+<line x1="416" x2="695" y1="189.5" y2="189.5" stroke="#dce2e9"/>
+<text x="388" y="141.25" class="">75</text>
+<line x1="416" x2="695" y1="137.25" y2="137.25" stroke="#dce2e9"/>
+<text x="388" y="89.0" class="">100</text>
+<line x1="416" x2="695" y1="85.0" y2="85.0" stroke="#dce2e9"/>
+<text x="444" y="317" class="">K=2</text>
+<text x="548" y="317" class="">K=6</text>
+<text x="652" y="317" class="">K=12</text>
+<polyline points="454,276.5833333333333 557,289.6458333333333 660,294.0" fill="none" stroke="#4a789f" stroke-width="2.5" stroke-dasharray="5,4"/>
+<circle cx="454" cy="276.5833333333333" r="3.5" fill="#4a789f"/>
+<circle cx="557" cy="289.6458333333333" r="3.5" fill="#4a789f"/>
+<circle cx="660" cy="294.0" r="3.5" fill="#4a789f"/>
+<polyline points="454,272.2291666666667 557,280.9375 660,276.5833333333333" fill="none" stroke="#4a789f" stroke-width="2.5"/>
+<circle cx="454" cy="272.2291666666667" r="3.5" fill="#4a789f"/>
+<circle cx="557" cy="280.9375" r="3.5" fill="#4a789f"/>
+<circle cx="660" cy="276.5833333333333" r="3.5" fill="#4a789f"/>
+<polyline points="660,272.2291666666667" fill="none" stroke="#4a789f" stroke-width="2.5" stroke-dasharray="2,2"/>
+<circle cx="660" cy="272.2291666666667" r="3.5" fill="#4a789f"/>
+<polyline points="454,263.5208333333333 557,285.2916666666667 660,289.6458333333333" fill="none" stroke="#c5763c" stroke-width="2.5" stroke-dasharray="5,4"/>
+<circle cx="454" cy="263.5208333333333" r="3.5" fill="#c5763c"/>
+<circle cx="557" cy="285.2916666666667" r="3.5" fill="#c5763c"/>
+<circle cx="660" cy="289.6458333333333" r="3.5" fill="#c5763c"/>
+<polyline points="454,259.1666666666667 557,280.9375 660,276.5833333333333" fill="none" stroke="#c5763c" stroke-width="2.5"/>
+<circle cx="454" cy="259.1666666666667" r="3.5" fill="#c5763c"/>
+<circle cx="557" cy="280.9375" r="3.5" fill="#c5763c"/>
+<circle cx="660" cy="276.5833333333333" r="3.5" fill="#c5763c"/>
+<polyline points="" fill="none" stroke="#c5763c" stroke-width="2.5" stroke-dasharray="2,2"/>
+<text x="742" y="62" class="">reasoning cap reached</text>
+<text x="742" y="298.0" class="">0</text>
+<line x1="770" x2="1049" y1="294.0" y2="294.0" stroke="#dce2e9"/>
+<text x="742" y="245.75" class="">25</text>
+<line x1="770" x2="1049" y1="241.75" y2="241.75" stroke="#dce2e9"/>
+<text x="742" y="193.5" class="">50</text>
+<line x1="770" x2="1049" y1="189.5" y2="189.5" stroke="#dce2e9"/>
+<text x="742" y="141.25" class="">75</text>
+<line x1="770" x2="1049" y1="137.25" y2="137.25" stroke="#dce2e9"/>
+<text x="742" y="89.0" class="">100</text>
+<line x1="770" x2="1049" y1="85.0" y2="85.0" stroke="#dce2e9"/>
+<text x="798" y="317" class="">K=2</text>
+<text x="902" y="317" class="">K=6</text>
+<text x="1006" y="317" class="">K=12</text>
+<polyline points="808,119.83333333333334 911,85.0 1014,85.0" fill="none" stroke="#4a789f" stroke-width="2.5" stroke-dasharray="5,4"/>
+<circle cx="808" cy="119.83333333333334" r="3.5" fill="#4a789f"/>
+<circle cx="911" cy="85.0" r="3.5" fill="#4a789f"/>
+<circle cx="1014" cy="85.0" r="3.5" fill="#4a789f"/>
+<polyline points="808,215.625 911,137.25 1014,102.41666666666666" fill="none" stroke="#4a789f" stroke-width="2.5"/>
+<circle cx="808" cy="215.625" r="3.5" fill="#4a789f"/>
+<circle cx="911" cy="137.25" r="3.5" fill="#4a789f"/>
+<circle cx="1014" cy="102.41666666666666" r="3.5" fill="#4a789f"/>
+<polyline points="1014,202.5625" fill="none" stroke="#4a789f" stroke-width="2.5" stroke-dasharray="2,2"/>
+<circle cx="1014" cy="202.5625" r="3.5" fill="#4a789f"/>
+<polyline points="808,145.95833333333334 911,89.35416666666666 1014,89.35416666666666" fill="none" stroke="#c5763c" stroke-width="2.5" stroke-dasharray="5,4"/>
+<circle cx="808" cy="145.95833333333334" r="3.5" fill="#c5763c"/>
+<circle cx="911" cy="89.35416666666666" r="3.5" fill="#c5763c"/>
+<circle cx="1014" cy="89.35416666666666" r="3.5" fill="#c5763c"/>
+<polyline points="808,294.0 911,250.45833333333334 1014,219.97916666666669" fill="none" stroke="#c5763c" stroke-width="2.5"/>
+<circle cx="808" cy="294.0" r="3.5" fill="#c5763c"/>
+<circle cx="911" cy="250.45833333333334" r="3.5" fill="#c5763c"/>
+<circle cx="1014" cy="219.97916666666669" r="3.5" fill="#c5763c"/>
+<polyline points="" fill="none" stroke="#c5763c" stroke-width="2.5" stroke-dasharray="2,2"/>
+<text x="36" y="350" class="">Blue 8B · orange 32B · dashed 1024 · solid 4096 · dotted/point 8192</text>
+<text x="36" y="380" class="">8192 has 8B K12 data only; no 32B 8192 trial passed the smoke gate.</text>
+</svg>

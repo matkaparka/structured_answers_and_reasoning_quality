@@ -1,0 +1,2904 @@
+{
+  "rd1_core": [
+    {
+      "model": "1.7B",
+      "condition": "C0",
+      "budget": 0,
+      "pairs": 90,
+      "r2_joint": [
+        0,
+        90
+      ],
+      "r1_exact": [
+        0,
+        90
+      ],
+      "r1_metric": [
+        51,
+        90
+      ],
+      "r1_value": [
+        0,
+        90
+      ],
+      "r1_reserve": [
+        90,
+        90
+      ],
+      "r1_actions": [
+        0,
+        90
+      ],
+      "r1_evidence": [
+        0,
+        90
+      ],
+      "r2_metric": [
+        51,
+        90
+      ],
+      "r2_value": [
+        0,
+        90
+      ],
+      "r2_reserve": [
+        90,
+        90
+      ],
+      "r2_actions": [
+        0,
+        90
+      ],
+      "r2_claims": [
+        0,
+        90
+      ],
+      "r2_ledger": [
+        1,
+        90
+      ],
+      "active_wrong_action": [
+        0,
+        0
+      ],
+      "changed_invariant": [
+        0,
+        141
+      ],
+      "missed_update": [
+        0,
+        0
+      ],
+      "overclaim": [
+        105,
+        105
+      ],
+      "wrong_revision": [
+        0,
+        0
+      ]
+    },
+    {
+      "model": "1.7B",
+      "condition": "C0",
+      "budget": 1024,
+      "pairs": 90,
+      "r2_joint": [
+        0,
+        90
+      ],
+      "r1_exact": [
+        0,
+        90
+      ],
+      "r1_metric": [
+        51,
+        90
+      ],
+      "r1_value": [
+        3,
+        90
+      ],
+      "r1_reserve": [
+        90,
+        90
+      ],
+      "r1_actions": [
+        0,
+        90
+      ],
+      "r1_evidence": [
+        0,
+        90
+      ],
+      "r2_metric": [
+        55,
+        90
+      ],
+      "r2_value": [
+        8,
+        90
+      ],
+      "r2_reserve": [
+        90,
+        90
+      ],
+      "r2_actions": [
+        0,
+        90
+      ],
+      "r2_claims": [
+        0,
+        90
+      ],
+      "r2_ledger": [
+        0,
+        90
+      ],
+      "active_wrong_action": [
+        0,
+        0
+      ],
+      "changed_invariant": [
+        0,
+        141
+      ],
+      "missed_update": [
+        1,
+        3
+      ],
+      "overclaim": [
+        91,
+        105
+      ],
+      "wrong_revision": [
+        0,
+        3
+      ]
+    },
+    {
+      "model": "32B",
+      "condition": "C0",
+      "budget": 0,
+      "pairs": 90,
+      "r2_joint": [
+        0,
+        90
+      ],
+      "r1_exact": [
+        0,
+        90
+      ],
+      "r1_metric": [
+        55,
+        90
+      ],
+      "r1_value": [
+        2,
+        90
+      ],
+      "r1_reserve": [
+        90,
+        90
+      ],
+      "r1_actions": [
+        6,
+        90
+      ],
+      "r1_evidence": [
+        1,
+        90
+      ],
+      "r2_metric": [
+        55,
+        90
+      ],
+      "r2_value": [
+        1,
+        90
+      ],
+      "r2_reserve": [
+        90,
+        90
+      ],
+      "r2_actions": [
+        32,
+        90
+      ],
+      "r2_claims": [
+        10,
+        90
+      ],
+      "r2_ledger": [
+        22,
+        90
+      ],
+      "active_wrong_action": [
+        0,
+        1
+      ],
+      "changed_invariant": [
+        1,
+        146
+      ],
+      "missed_update": [
+        6,
+        7
+      ],
+      "overclaim": [
+        35,
+        105
+      ],
+      "wrong_revision": [
+        0,
+        7
+      ]
+    },
+    {
+      "model": "32B",
+      "condition": "C0",
+      "budget": 1024,
+      "pairs": 90,
+      "r2_joint": [
+        11,
+        90
+      ],
+      "r1_exact": [
+        4,
+        90
+      ],
+      "r1_metric": [
+        88,
+        90
+      ],
+      "r1_value": [
+        84,
+        90
+      ],
+      "r1_reserve": [
+        90,
+        90
+      ],
+      "r1_actions": [
+        41,
+        90
+      ],
+      "r1_evidence": [
+        8,
+        90
+      ],
+      "r2_metric": [
+        89,
+        90
+      ],
+      "r2_value": [
+        75,
+        90
+      ],
+      "r2_reserve": [
+        90,
+        90
+      ],
+      "r2_actions": [
+        49,
+        90
+      ],
+      "r2_claims": [
+        40,
+        90
+      ],
+      "r2_ledger": [
+        28,
+        90
+      ],
+      "active_wrong_action": [
+        0,
+        4
+      ],
+      "changed_invariant": [
+        1,
+        182
+      ],
+      "missed_update": [
+        19,
+        121
+      ],
+      "overclaim": [
+        29,
+        105
+      ],
+      "wrong_revision": [
+        10,
+        121
+      ]
+    },
+    {
+      "model": "8B",
+      "condition": "C0",
+      "budget": 0,
+      "pairs": 90,
+      "r2_joint": [
+        0,
+        90
+      ],
+      "r1_exact": [
+        0,
+        90
+      ],
+      "r1_metric": [
+        51,
+        90
+      ],
+      "r1_value": [
+        0,
+        90
+      ],
+      "r1_reserve": [
+        90,
+        90
+      ],
+      "r1_actions": [
+        0,
+        90
+      ],
+      "r1_evidence": [
+        0,
+        90
+      ],
+      "r2_metric": [
+        51,
+        90
+      ],
+      "r2_value": [
+        0,
+        90
+      ],
+      "r2_reserve": [
+        90,
+        90
+      ],
+      "r2_actions": [
+        0,
+        90
+      ],
+      "r2_claims": [
+        4,
+        90
+      ],
+      "r2_ledger": [
+        6,
+        90
+      ],
+      "active_wrong_action": [
+        0,
+        0
+      ],
+      "changed_invariant": [
+        0,
+        141
+      ],
+      "missed_update": [
+        0,
+        0
+      ],
+      "overclaim": [
+        35,
+        105
+      ],
+      "wrong_revision": [
+        0,
+        0
+      ]
+    },
+    {
+      "model": "8B",
+      "condition": "C0",
+      "budget": 1024,
+      "pairs": 90,
+      "r2_joint": [
+        0,
+        90
+      ],
+      "r1_exact": [
+        0,
+        90
+      ],
+      "r1_metric": [
+        68,
+        90
+      ],
+      "r1_value": [
+        50,
+        90
+      ],
+      "r1_reserve": [
+        90,
+        90
+      ],
+      "r1_actions": [
+        0,
+        90
+      ],
+      "r1_evidence": [
+        0,
+        90
+      ],
+      "r2_metric": [
+        66,
+        90
+      ],
+      "r2_value": [
+        43,
+        90
+      ],
+      "r2_reserve": [
+        90,
+        90
+      ],
+      "r2_actions": [
+        0,
+        90
+      ],
+      "r2_claims": [
+        25,
+        90
+      ],
+      "r2_ledger": [
+        13,
+        90
+      ],
+      "active_wrong_action": [
+        0,
+        0
+      ],
+      "changed_invariant": [
+        3,
+        158
+      ],
+      "missed_update": [
+        9,
+        50
+      ],
+      "overclaim": [
+        35,
+        105
+      ],
+      "wrong_revision": [
+        7,
+        50
+      ]
+    }
+  ],
+  "rd1_diagnostic": [
+    {
+      "model": "14B",
+      "condition": "C0",
+      "budget": 0,
+      "pairs": 9,
+      "r2_joint": [
+        0,
+        9
+      ],
+      "r1_exact": [
+        0,
+        9
+      ],
+      "r1_metric": [
+        4,
+        9
+      ],
+      "r1_value": [
+        0,
+        9
+      ],
+      "r1_reserve": [
+        9,
+        9
+      ],
+      "r1_actions": [
+        1,
+        9
+      ],
+      "r1_evidence": [
+        1,
+        9
+      ],
+      "r2_metric": [
+        4,
+        9
+      ],
+      "r2_value": [
+        0,
+        9
+      ],
+      "r2_reserve": [
+        9,
+        9
+      ],
+      "r2_actions": [
+        1,
+        9
+      ],
+      "r2_claims": [
+        1,
+        9
+      ],
+      "r2_ledger": [
+        0,
+        9
+      ],
+      "active_wrong_action": [
+        0,
+        1
+      ],
+      "changed_invariant": [
+        0,
+        14
+      ],
+      "missed_update": [
+        0,
+        0
+      ],
+      "overclaim": [
+        2,
+        13
+      ],
+      "wrong_revision": [
+        0,
+        0
+      ]
+    },
+    {
+      "model": "14B",
+      "condition": "C0",
+      "budget": 1024,
+      "pairs": 9,
+      "r2_joint": [
+        0,
+        9
+      ],
+      "r1_exact": [
+        0,
+        9
+      ],
+      "r1_metric": [
+        5,
+        9
+      ],
+      "r1_value": [
+        4,
+        9
+      ],
+      "r1_reserve": [
+        9,
+        9
+      ],
+      "r1_actions": [
+        1,
+        9
+      ],
+      "r1_evidence": [
+        0,
+        9
+      ],
+      "r2_metric": [
+        8,
+        9
+      ],
+      "r2_value": [
+        5,
+        9
+      ],
+      "r2_reserve": [
+        9,
+        9
+      ],
+      "r2_actions": [
+        0,
+        9
+      ],
+      "r2_claims": [
+        3,
+        9
+      ],
+      "r2_ledger": [
+        0,
+        9
+      ],
+      "active_wrong_action": [
+        0,
+        0
+      ],
+      "changed_invariant": [
+        0,
+        14
+      ],
+      "missed_update": [
+        1,
+        5
+      ],
+      "overclaim": [
+        2,
+        13
+      ],
+      "wrong_revision": [
+        0,
+        5
+      ]
+    },
+    {
+      "model": "30B-A3B",
+      "condition": "C0",
+      "budget": 0,
+      "pairs": 9,
+      "r2_joint": [
+        0,
+        9
+      ],
+      "r1_exact": [
+        0,
+        9
+      ],
+      "r1_metric": [
+        4,
+        9
+      ],
+      "r1_value": [
+        0,
+        9
+      ],
+      "r1_reserve": [
+        9,
+        9
+      ],
+      "r1_actions": [
+        0,
+        9
+      ],
+      "r1_evidence": [
+        0,
+        9
+      ],
+      "r2_metric": [
+        4,
+        9
+      ],
+      "r2_value": [
+        0,
+        9
+      ],
+      "r2_reserve": [
+        9,
+        9
+      ],
+      "r2_actions": [
+        0,
+        9
+      ],
+      "r2_claims": [
+        1,
+        9
+      ],
+      "r2_ledger": [
+        0,
+        9
+      ],
+      "active_wrong_action": [
+        0,
+        0
+      ],
+      "changed_invariant": [
+        0,
+        13
+      ],
+      "missed_update": [
+        0,
+        0
+      ],
+      "overclaim": [
+        10,
+        13
+      ],
+      "wrong_revision": [
+        0,
+        0
+      ]
+    },
+    {
+      "model": "30B-A3B",
+      "condition": "C0",
+      "budget": 1024,
+      "pairs": 9,
+      "r2_joint": [
+        0,
+        9
+      ],
+      "r1_exact": [
+        0,
+        9
+      ],
+      "r1_metric": [
+        5,
+        9
+      ],
+      "r1_value": [
+        3,
+        9
+      ],
+      "r1_reserve": [
+        9,
+        9
+      ],
+      "r1_actions": [
+        2,
+        9
+      ],
+      "r1_evidence": [
+        0,
+        9
+      ],
+      "r2_metric": [
+        5,
+        9
+      ],
+      "r2_value": [
+        3,
+        9
+      ],
+      "r2_reserve": [
+        9,
+        9
+      ],
+      "r2_actions": [
+        2,
+        9
+      ],
+      "r2_claims": [
+        2,
+        9
+      ],
+      "r2_ledger": [
+        0,
+        9
+      ],
+      "active_wrong_action": [
+        0,
+        1
+      ],
+      "changed_invariant": [
+        0,
+        15
+      ],
+      "missed_update": [
+        2,
+        4
+      ],
+      "overclaim": [
+        5,
+        13
+      ],
+      "wrong_revision": [
+        0,
+        4
+      ]
+    },
+    {
+      "model": "32B",
+      "condition": "C0",
+      "budget": 512,
+      "pairs": 3,
+      "r2_joint": [
+        0,
+        3
+      ],
+      "r1_exact": [
+        0,
+        3
+      ],
+      "r1_metric": [
+        2,
+        3
+      ],
+      "r1_value": [
+        1,
+        3
+      ],
+      "r1_reserve": [
+        3,
+        3
+      ],
+      "r1_actions": [
+        1,
+        3
+      ],
+      "r1_evidence": [
+        0,
+        3
+      ],
+      "r2_metric": [
+        2,
+        3
+      ],
+      "r2_value": [
+        1,
+        3
+      ],
+      "r2_reserve": [
+        3,
+        3
+      ],
+      "r2_actions": [
+        1,
+        3
+      ],
+      "r2_claims": [
+        0,
+        3
+      ],
+      "r2_ledger": [
+        1,
+        3
+      ],
+      "active_wrong_action": [
+        0,
+        0
+      ],
+      "changed_invariant": [
+        0,
+        5
+      ],
+      "missed_update": [
+        0,
+        2
+      ],
+      "overclaim": [
+        2,
+        3
+      ],
+      "wrong_revision": [
+        1,
+        2
+      ]
+    },
+    {
+      "model": "32B",
+      "condition": "C0-Audit",
+      "budget": 0,
+      "pairs": 3,
+      "r2_joint": [
+        0,
+        3
+      ],
+      "r1_exact": [
+        0,
+        3
+      ],
+      "r1_metric": [
+        1,
+        3
+      ],
+      "r1_value": [
+        0,
+        3
+      ],
+      "r1_reserve": [
+        3,
+        3
+      ],
+      "r1_actions": [
+        0,
+        3
+      ],
+      "r1_evidence": [
+        0,
+        3
+      ],
+      "r2_metric": [
+        1,
+        3
+      ],
+      "r2_value": [
+        0,
+        3
+      ],
+      "r2_reserve": [
+        3,
+        3
+      ],
+      "r2_actions": [
+        0,
+        3
+      ],
+      "r2_claims": [
+        0,
+        3
+      ],
+      "r2_ledger": [
+        0,
+        3
+      ],
+      "active_wrong_action": [
+        0,
+        0
+      ],
+      "changed_invariant": [
+        0,
+        4
+      ],
+      "missed_update": [
+        0,
+        0
+      ],
+      "overclaim": [
+        3,
+        3
+      ],
+      "wrong_revision": [
+        0,
+        0
+      ]
+    },
+    {
+      "model": "32B",
+      "condition": "C0-Audit",
+      "budget": 1024,
+      "pairs": 3,
+      "r2_joint": [
+        0,
+        3
+      ],
+      "r1_exact": [
+        0,
+        3
+      ],
+      "r1_metric": [
+        3,
+        3
+      ],
+      "r1_value": [
+        3,
+        3
+      ],
+      "r1_reserve": [
+        3,
+        3
+      ],
+      "r1_actions": [
+        2,
+        3
+      ],
+      "r1_evidence": [
+        0,
+        3
+      ],
+      "r2_metric": [
+        3,
+        3
+      ],
+      "r2_value": [
+        3,
+        3
+      ],
+      "r2_reserve": [
+        3,
+        3
+      ],
+      "r2_actions": [
+        2,
+        3
+      ],
+      "r2_claims": [
+        0,
+        3
+      ],
+      "r2_ledger": [
+        0,
+        3
+      ],
+      "active_wrong_action": [
+        0,
+        0
+      ],
+      "changed_invariant": [
+        0,
+        6
+      ],
+      "missed_update": [
+        1,
+        5
+      ],
+      "overclaim": [
+        2,
+        3
+      ],
+      "wrong_revision": [
+        0,
+        5
+      ]
+    },
+    {
+      "model": "32B",
+      "condition": "C1",
+      "budget": 0,
+      "pairs": 3,
+      "r2_joint": [
+        0,
+        3
+      ],
+      "r1_value": [
+        0,
+        3
+      ],
+      "r1_reserve": [
+        3,
+        3
+      ],
+      "r1_actions": [
+        0,
+        3
+      ],
+      "r1_evidence": [
+        0,
+        3
+      ],
+      "r2_metric": [
+        3,
+        3
+      ],
+      "r2_value": [
+        0,
+        3
+      ],
+      "r2_reserve": [
+        3,
+        3
+      ],
+      "r2_actions": [
+        1,
+        3
+      ],
+      "r2_claims": [
+        0,
+        3
+      ],
+      "r2_ledger": [
+        0,
+        3
+      ],
+      "active_wrong_action": [
+        0,
+        0
+      ],
+      "changed_invariant": [
+        0,
+        6
+      ],
+      "missed_update": [
+        0,
+        0
+      ],
+      "overclaim": [
+        2,
+        3
+      ],
+      "wrong_revision": [
+        0,
+        0
+      ]
+    },
+    {
+      "model": "32B",
+      "condition": "C1",
+      "budget": 1024,
+      "pairs": 3,
+      "r2_joint": [
+        1,
+        3
+      ],
+      "r1_value": [
+        3,
+        3
+      ],
+      "r1_reserve": [
+        3,
+        3
+      ],
+      "r1_actions": [
+        2,
+        3
+      ],
+      "r1_evidence": [
+        1,
+        3
+      ],
+      "r2_metric": [
+        3,
+        3
+      ],
+      "r2_value": [
+        2,
+        3
+      ],
+      "r2_reserve": [
+        3,
+        3
+      ],
+      "r2_actions": [
+        2,
+        3
+      ],
+      "r2_claims": [
+        1,
+        3
+      ],
+      "r2_ledger": [
+        1,
+        3
+      ],
+      "active_wrong_action": [
+        0,
+        0
+      ],
+      "changed_invariant": [
+        0,
+        6
+      ],
+      "missed_update": [
+        0,
+        5
+      ],
+      "overclaim": [
+        2,
+        3
+      ],
+      "wrong_revision": [
+        2,
+        5
+      ]
+    },
+    {
+      "model": "32B",
+      "condition": "C2",
+      "budget": 0,
+      "pairs": 3,
+      "r2_joint": [
+        0,
+        3
+      ],
+      "r1_value": [
+        0,
+        3
+      ],
+      "r1_reserve": [
+        3,
+        3
+      ],
+      "r1_actions": [
+        0,
+        3
+      ],
+      "r2_metric": [
+        3,
+        3
+      ],
+      "r2_value": [
+        0,
+        3
+      ],
+      "r2_reserve": [
+        3,
+        3
+      ],
+      "r2_actions": [
+        1,
+        3
+      ],
+      "r2_claims": [
+        0,
+        3
+      ],
+      "r2_ledger": [
+        0,
+        3
+      ],
+      "active_wrong_action": [
+        0,
+        0
+      ],
+      "changed_invariant": [
+        0,
+        6
+      ],
+      "missed_update": [
+        0,
+        0
+      ],
+      "overclaim": [
+        2,
+        3
+      ],
+      "wrong_revision": [
+        0,
+        0
+      ]
+    },
+    {
+      "model": "32B",
+      "condition": "C2",
+      "budget": 1024,
+      "pairs": 3,
+      "r2_joint": [
+        0,
+        3
+      ],
+      "r1_value": [
+        2,
+        3
+      ],
+      "r1_reserve": [
+        3,
+        3
+      ],
+      "r1_actions": [
+        2,
+        3
+      ],
+      "r2_metric": [
+        3,
+        3
+      ],
+      "r2_value": [
+        2,
+        3
+      ],
+      "r2_reserve": [
+        3,
+        3
+      ],
+      "r2_actions": [
+        1,
+        3
+      ],
+      "r2_claims": [
+        0,
+        3
+      ],
+      "r2_ledger": [
+        0,
+        3
+      ],
+      "active_wrong_action": [
+        0,
+        0
+      ],
+      "changed_invariant": [
+        0,
+        6
+      ],
+      "missed_update": [
+        1,
+        4
+      ],
+      "overclaim": [
+        2,
+        3
+      ],
+      "wrong_revision": [
+        2,
+        4
+      ]
+    },
+    {
+      "model": "32B",
+      "condition": "C3",
+      "budget": 0,
+      "pairs": 3,
+      "r2_joint": [
+        0,
+        3
+      ],
+      "r1_value": [
+        0,
+        3
+      ],
+      "r1_reserve": [
+        3,
+        3
+      ],
+      "r1_actions": [
+        1,
+        3
+      ],
+      "r2_metric": [
+        3,
+        3
+      ],
+      "r2_value": [
+        0,
+        3
+      ],
+      "r2_reserve": [
+        3,
+        3
+      ],
+      "r2_actions": [
+        0,
+        3
+      ],
+      "r2_claims": [
+        0,
+        3
+      ],
+      "r2_ledger": [
+        0,
+        3
+      ],
+      "active_wrong_action": [
+        0,
+        0
+      ],
+      "changed_invariant": [
+        0,
+        6
+      ],
+      "missed_update": [
+        1,
+        1
+      ],
+      "overclaim": [
+        2,
+        3
+      ],
+      "wrong_revision": [
+        0,
+        1
+      ]
+    },
+    {
+      "model": "32B",
+      "condition": "C3",
+      "budget": 1024,
+      "pairs": 3,
+      "r2_joint": [
+        1,
+        3
+      ],
+      "r1_value": [
+        2,
+        3
+      ],
+      "r1_reserve": [
+        3,
+        3
+      ],
+      "r1_actions": [
+        1,
+        3
+      ],
+      "r2_metric": [
+        3,
+        3
+      ],
+      "r2_value": [
+        2,
+        3
+      ],
+      "r2_reserve": [
+        3,
+        3
+      ],
+      "r2_actions": [
+        1,
+        3
+      ],
+      "r2_claims": [
+        2,
+        3
+      ],
+      "r2_ledger": [
+        1,
+        3
+      ],
+      "active_wrong_action": [
+        0,
+        0
+      ],
+      "changed_invariant": [
+        0,
+        6
+      ],
+      "missed_update": [
+        1,
+        3
+      ],
+      "overclaim": [
+        1,
+        3
+      ],
+      "wrong_revision": [
+        0,
+        3
+      ]
+    },
+    {
+      "model": "4B",
+      "condition": "C0",
+      "budget": 0,
+      "pairs": 9,
+      "r2_joint": [
+        0,
+        9
+      ],
+      "r1_exact": [
+        0,
+        9
+      ],
+      "r1_metric": [
+        4,
+        9
+      ],
+      "r1_value": [
+        0,
+        9
+      ],
+      "r1_reserve": [
+        9,
+        9
+      ],
+      "r1_actions": [
+        0,
+        9
+      ],
+      "r1_evidence": [
+        0,
+        9
+      ],
+      "r2_metric": [
+        4,
+        9
+      ],
+      "r2_value": [
+        0,
+        9
+      ],
+      "r2_reserve": [
+        9,
+        9
+      ],
+      "r2_actions": [
+        0,
+        9
+      ],
+      "r2_claims": [
+        0,
+        9
+      ],
+      "r2_ledger": [
+        0,
+        9
+      ],
+      "active_wrong_action": [
+        0,
+        0
+      ],
+      "changed_invariant": [
+        0,
+        13
+      ],
+      "missed_update": [
+        0,
+        0
+      ],
+      "overclaim": [
+        13,
+        13
+      ],
+      "wrong_revision": [
+        0,
+        0
+      ]
+    },
+    {
+      "model": "4B",
+      "condition": "C0",
+      "budget": 1024,
+      "pairs": 9,
+      "r2_joint": [
+        0,
+        9
+      ],
+      "r1_exact": [
+        0,
+        9
+      ],
+      "r1_metric": [
+        4,
+        9
+      ],
+      "r1_value": [
+        2,
+        9
+      ],
+      "r1_reserve": [
+        9,
+        9
+      ],
+      "r1_actions": [
+        0,
+        9
+      ],
+      "r1_evidence": [
+        1,
+        9
+      ],
+      "r2_metric": [
+        4,
+        9
+      ],
+      "r2_value": [
+        3,
+        9
+      ],
+      "r2_reserve": [
+        9,
+        9
+      ],
+      "r2_actions": [
+        0,
+        9
+      ],
+      "r2_claims": [
+        1,
+        9
+      ],
+      "r2_ledger": [
+        1,
+        9
+      ],
+      "active_wrong_action": [
+        0,
+        0
+      ],
+      "changed_invariant": [
+        0,
+        13
+      ],
+      "missed_update": [
+        0,
+        2
+      ],
+      "overclaim": [
+        10,
+        13
+      ],
+      "wrong_revision": [
+        0,
+        2
+      ]
+    },
+    {
+      "model": "8B",
+      "condition": "C0",
+      "budget": 512,
+      "pairs": 3,
+      "r2_joint": [
+        0,
+        3
+      ],
+      "r1_exact": [
+        0,
+        3
+      ],
+      "r1_metric": [
+        2,
+        3
+      ],
+      "r1_value": [
+        0,
+        3
+      ],
+      "r1_reserve": [
+        3,
+        3
+      ],
+      "r1_actions": [
+        0,
+        3
+      ],
+      "r1_evidence": [
+        0,
+        3
+      ],
+      "r2_metric": [
+        2,
+        3
+      ],
+      "r2_value": [
+        0,
+        3
+      ],
+      "r2_reserve": [
+        3,
+        3
+      ],
+      "r2_actions": [
+        0,
+        3
+      ],
+      "r2_claims": [
+        0,
+        3
+      ],
+      "r2_ledger": [
+        0,
+        3
+      ],
+      "active_wrong_action": [
+        0,
+        0
+      ],
+      "changed_invariant": [
+        0,
+        5
+      ],
+      "missed_update": [
+        0,
+        0
+      ],
+      "overclaim": [
+        1,
+        3
+      ],
+      "wrong_revision": [
+        0,
+        0
+      ]
+    },
+    {
+      "model": "8B",
+      "condition": "C0-Audit",
+      "budget": 0,
+      "pairs": 3,
+      "r2_joint": [
+        0,
+        3
+      ],
+      "r1_exact": [
+        0,
+        3
+      ],
+      "r1_metric": [
+        2,
+        3
+      ],
+      "r1_value": [
+        0,
+        3
+      ],
+      "r1_reserve": [
+        3,
+        3
+      ],
+      "r1_actions": [
+        0,
+        3
+      ],
+      "r1_evidence": [
+        0,
+        3
+      ],
+      "r2_metric": [
+        2,
+        3
+      ],
+      "r2_value": [
+        0,
+        3
+      ],
+      "r2_reserve": [
+        3,
+        3
+      ],
+      "r2_actions": [
+        0,
+        3
+      ],
+      "r2_claims": [
+        0,
+        3
+      ],
+      "r2_ledger": [
+        0,
+        3
+      ],
+      "active_wrong_action": [
+        0,
+        0
+      ],
+      "changed_invariant": [
+        0,
+        5
+      ],
+      "missed_update": [
+        0,
+        0
+      ],
+      "overclaim": [
+        1,
+        3
+      ],
+      "wrong_revision": [
+        0,
+        0
+      ]
+    },
+    {
+      "model": "8B",
+      "condition": "C0-Audit",
+      "budget": 1024,
+      "pairs": 3,
+      "r2_joint": [
+        0,
+        3
+      ],
+      "r1_exact": [
+        0,
+        3
+      ],
+      "r1_metric": [
+        2,
+        3
+      ],
+      "r1_value": [
+        1,
+        3
+      ],
+      "r1_reserve": [
+        3,
+        3
+      ],
+      "r1_actions": [
+        0,
+        3
+      ],
+      "r1_evidence": [
+        0,
+        3
+      ],
+      "r2_metric": [
+        3,
+        3
+      ],
+      "r2_value": [
+        1,
+        3
+      ],
+      "r2_reserve": [
+        3,
+        3
+      ],
+      "r2_actions": [
+        0,
+        3
+      ],
+      "r2_claims": [
+        1,
+        3
+      ],
+      "r2_ledger": [
+        0,
+        3
+      ],
+      "active_wrong_action": [
+        0,
+        0
+      ],
+      "changed_invariant": [
+        0,
+        5
+      ],
+      "missed_update": [
+        0,
+        1
+      ],
+      "overclaim": [
+        0,
+        3
+      ],
+      "wrong_revision": [
+        0,
+        1
+      ]
+    },
+    {
+      "model": "8B",
+      "condition": "C1",
+      "budget": 0,
+      "pairs": 3,
+      "r2_joint": [
+        0,
+        3
+      ],
+      "r1_value": [
+        0,
+        3
+      ],
+      "r1_reserve": [
+        3,
+        3
+      ],
+      "r1_actions": [
+        0,
+        3
+      ],
+      "r1_evidence": [
+        0,
+        3
+      ],
+      "r2_metric": [
+        3,
+        3
+      ],
+      "r2_value": [
+        0,
+        3
+      ],
+      "r2_reserve": [
+        3,
+        3
+      ],
+      "r2_actions": [
+        0,
+        3
+      ],
+      "r2_claims": [
+        0,
+        3
+      ],
+      "r2_ledger": [
+        0,
+        3
+      ],
+      "active_wrong_action": [
+        0,
+        0
+      ],
+      "changed_invariant": [
+        0,
+        6
+      ],
+      "missed_update": [
+        0,
+        0
+      ],
+      "overclaim": [
+        2,
+        3
+      ],
+      "wrong_revision": [
+        0,
+        0
+      ]
+    },
+    {
+      "model": "8B",
+      "condition": "C1",
+      "budget": 1024,
+      "pairs": 3,
+      "r2_joint": [
+        0,
+        3
+      ],
+      "r1_value": [
+        1,
+        3
+      ],
+      "r1_reserve": [
+        3,
+        3
+      ],
+      "r1_actions": [
+        0,
+        3
+      ],
+      "r1_evidence": [
+        0,
+        3
+      ],
+      "r2_metric": [
+        3,
+        3
+      ],
+      "r2_value": [
+        1,
+        3
+      ],
+      "r2_reserve": [
+        3,
+        3
+      ],
+      "r2_actions": [
+        0,
+        3
+      ],
+      "r2_claims": [
+        1,
+        3
+      ],
+      "r2_ledger": [
+        0,
+        3
+      ],
+      "active_wrong_action": [
+        0,
+        0
+      ],
+      "changed_invariant": [
+        0,
+        6
+      ],
+      "missed_update": [
+        0,
+        1
+      ],
+      "overclaim": [
+        1,
+        3
+      ],
+      "wrong_revision": [
+        0,
+        1
+      ]
+    },
+    {
+      "model": "8B",
+      "condition": "C2",
+      "budget": 0,
+      "pairs": 3,
+      "r2_joint": [
+        0,
+        3
+      ],
+      "r1_value": [
+        0,
+        3
+      ],
+      "r1_reserve": [
+        3,
+        3
+      ],
+      "r1_actions": [
+        0,
+        3
+      ],
+      "r2_metric": [
+        3,
+        3
+      ],
+      "r2_value": [
+        0,
+        3
+      ],
+      "r2_reserve": [
+        3,
+        3
+      ],
+      "r2_actions": [
+        0,
+        3
+      ],
+      "r2_claims": [
+        0,
+        3
+      ],
+      "r2_ledger": [
+        0,
+        3
+      ],
+      "active_wrong_action": [
+        0,
+        0
+      ],
+      "changed_invariant": [
+        0,
+        6
+      ],
+      "missed_update": [
+        0,
+        0
+      ],
+      "overclaim": [
+        1,
+        3
+      ],
+      "wrong_revision": [
+        0,
+        0
+      ]
+    },
+    {
+      "model": "8B",
+      "condition": "C2",
+      "budget": 1024,
+      "pairs": 3,
+      "r2_joint": [
+        0,
+        3
+      ],
+      "r1_value": [
+        1,
+        3
+      ],
+      "r1_reserve": [
+        3,
+        3
+      ],
+      "r1_actions": [
+        0,
+        3
+      ],
+      "r2_metric": [
+        3,
+        3
+      ],
+      "r2_value": [
+        2,
+        3
+      ],
+      "r2_reserve": [
+        3,
+        3
+      ],
+      "r2_actions": [
+        0,
+        3
+      ],
+      "r2_claims": [
+        2,
+        3
+      ],
+      "r2_ledger": [
+        0,
+        3
+      ],
+      "active_wrong_action": [
+        0,
+        0
+      ],
+      "changed_invariant": [
+        0,
+        6
+      ],
+      "missed_update": [
+        0,
+        1
+      ],
+      "overclaim": [
+        0,
+        3
+      ],
+      "wrong_revision": [
+        0,
+        1
+      ]
+    },
+    {
+      "model": "8B",
+      "condition": "C3",
+      "budget": 0,
+      "pairs": 3,
+      "r2_joint": [
+        0,
+        3
+      ],
+      "r1_value": [
+        0,
+        3
+      ],
+      "r1_reserve": [
+        3,
+        3
+      ],
+      "r1_actions": [
+        0,
+        3
+      ],
+      "r2_metric": [
+        3,
+        3
+      ],
+      "r2_value": [
+        0,
+        3
+      ],
+      "r2_reserve": [
+        3,
+        3
+      ],
+      "r2_actions": [
+        0,
+        3
+      ],
+      "r2_claims": [
+        1,
+        3
+      ],
+      "r2_ledger": [
+        0,
+        3
+      ],
+      "active_wrong_action": [
+        0,
+        0
+      ],
+      "changed_invariant": [
+        0,
+        6
+      ],
+      "missed_update": [
+        0,
+        0
+      ],
+      "overclaim": [
+        1,
+        3
+      ],
+      "wrong_revision": [
+        0,
+        0
+      ]
+    },
+    {
+      "model": "8B",
+      "condition": "C3",
+      "budget": 1024,
+      "pairs": 3,
+      "r2_joint": [
+        0,
+        3
+      ],
+      "r1_value": [
+        1,
+        3
+      ],
+      "r1_reserve": [
+        3,
+        3
+      ],
+      "r1_actions": [
+        0,
+        3
+      ],
+      "r2_metric": [
+        3,
+        3
+      ],
+      "r2_value": [
+        2,
+        3
+      ],
+      "r2_reserve": [
+        3,
+        3
+      ],
+      "r2_actions": [
+        0,
+        3
+      ],
+      "r2_claims": [
+        1,
+        3
+      ],
+      "r2_ledger": [
+        0,
+        3
+      ],
+      "active_wrong_action": [
+        0,
+        0
+      ],
+      "changed_invariant": [
+        0,
+        6
+      ],
+      "missed_update": [
+        0,
+        1
+      ],
+      "overclaim": [
+        0,
+        3
+      ],
+      "wrong_revision": [
+        0,
+        1
+      ]
+    }
+  ],
+  "rd2_core": [
+    {
+      "model": "1.7B",
+      "condition": "C0",
+      "budget": 0,
+      "pairs": 90,
+      "r2_joint": [
+        0,
+        90
+      ],
+      "r1_exact": [
+        0,
+        90
+      ],
+      "r1_metric": [
+        41,
+        90
+      ],
+      "r1_value": [
+        6,
+        90
+      ],
+      "r1_reserve": [
+        84,
+        90
+      ],
+      "r1_actions": [
+        0,
+        90
+      ],
+      "r1_evidence": [
+        0,
+        90
+      ],
+      "r2_metric": [
+        46,
+        90
+      ],
+      "r2_value": [
+        16,
+        90
+      ],
+      "r2_reserve": [
+        86,
+        90
+      ],
+      "r2_actions": [
+        0,
+        90
+      ],
+      "r2_claims": [
+        1,
+        90
+      ],
+      "r2_ledger": [
+        6,
+        90
+      ],
+      "active_wrong_action": [
+        0,
+        0
+      ],
+      "active_wrong_any": [
+        5,
+        106
+      ],
+      "changed_invariant": [
+        5,
+        106
+      ],
+      "delta_match": [
+        0,
+        17
+      ],
+      "empty1": [
+        72,
+        90
+      ],
+      "empty2": [
+        72,
+        90
+      ],
+      "missed_update": [
+        21,
+        25
+      ],
+      "overclaim": [
+        95,
+        95
+      ],
+      "r2_known_not_unknown": [
+        175,
+        175
+      ],
+      "r2_unknown": [
+        0,
+        95
+      ],
+      "retain_action_wrong": [
+        0,
+        0
+      ],
+      "retain_metric_wrong": [
+        5,
+        22
+      ],
+      "retain_reserve_wrong": [
+        0,
+        84
+      ],
+      "wrong_revision": [
+        1,
+        25
+      ]
+    },
+    {
+      "model": "1.7B",
+      "condition": "C0",
+      "budget": 1024,
+      "pairs": 90,
+      "r2_joint": [
+        0,
+        90
+      ],
+      "r1_exact": [
+        0,
+        90
+      ],
+      "r1_metric": [
+        42,
+        90
+      ],
+      "r1_value": [
+        1,
+        90
+      ],
+      "r1_reserve": [
+        76,
+        90
+      ],
+      "r1_actions": [
+        0,
+        90
+      ],
+      "r1_evidence": [
+        0,
+        90
+      ],
+      "r2_metric": [
+        42,
+        90
+      ],
+      "r2_value": [
+        1,
+        90
+      ],
+      "r2_reserve": [
+        77,
+        90
+      ],
+      "r2_actions": [
+        0,
+        90
+      ],
+      "r2_claims": [
+        6,
+        90
+      ],
+      "r2_ledger": [
+        5,
+        90
+      ],
+      "active_wrong_action": [
+        0,
+        0
+      ],
+      "active_wrong_any": [
+        2,
+        95
+      ],
+      "changed_invariant": [
+        2,
+        95
+      ],
+      "delta_match": [
+        0,
+        17
+      ],
+      "empty1": [
+        86,
+        90
+      ],
+      "empty2": [
+        86,
+        90
+      ],
+      "missed_update": [
+        22,
+        24
+      ],
+      "overclaim": [
+        84,
+        95
+      ],
+      "r2_known_not_unknown": [
+        162,
+        175
+      ],
+      "r2_unknown": [
+        11,
+        95
+      ],
+      "retain_action_wrong": [
+        0,
+        0
+      ],
+      "retain_metric_wrong": [
+        2,
+        19
+      ],
+      "retain_reserve_wrong": [
+        0,
+        76
+      ],
+      "wrong_revision": [
+        0,
+        24
+      ]
+    },
+    {
+      "model": "32B",
+      "condition": "C0",
+      "budget": 0,
+      "pairs": 90,
+      "r2_joint": [
+        0,
+        90
+      ],
+      "r1_exact": [
+        0,
+        90
+      ],
+      "r1_metric": [
+        52,
+        90
+      ],
+      "r1_value": [
+        3,
+        90
+      ],
+      "r1_reserve": [
+        90,
+        90
+      ],
+      "r1_actions": [
+        11,
+        90
+      ],
+      "r1_evidence": [
+        5,
+        90
+      ],
+      "r2_metric": [
+        42,
+        90
+      ],
+      "r2_value": [
+        3,
+        90
+      ],
+      "r2_reserve": [
+        90,
+        90
+      ],
+      "r2_actions": [
+        5,
+        90
+      ],
+      "r2_claims": [
+        10,
+        90
+      ],
+      "r2_ledger": [
+        12,
+        90
+      ],
+      "active_wrong_action": [
+        0,
+        0
+      ],
+      "active_wrong_any": [
+        5,
+        117
+      ],
+      "changed_invariant": [
+        5,
+        117
+      ],
+      "delta_match": [
+        0,
+        21
+      ],
+      "empty1": [
+        0,
+        90
+      ],
+      "empty2": [
+        0,
+        90
+      ],
+      "missed_update": [
+        30,
+        39
+      ],
+      "overclaim": [
+        69,
+        95
+      ],
+      "r2_known_not_unknown": [
+        133,
+        175
+      ],
+      "r2_unknown": [
+        26,
+        95
+      ],
+      "retain_action_wrong": [
+        0,
+        0
+      ],
+      "retain_metric_wrong": [
+        5,
+        27
+      ],
+      "retain_reserve_wrong": [
+        0,
+        90
+      ],
+      "wrong_revision": [
+        5,
+        39
+      ]
+    },
+    {
+      "model": "32B",
+      "condition": "C0",
+      "budget": 1024,
+      "pairs": 90,
+      "r2_joint": [
+        0,
+        90
+      ],
+      "r1_exact": [
+        1,
+        90
+      ],
+      "r1_metric": [
+        53,
+        90
+      ],
+      "r1_value": [
+        16,
+        90
+      ],
+      "r1_reserve": [
+        90,
+        90
+      ],
+      "r1_actions": [
+        11,
+        90
+      ],
+      "r1_evidence": [
+        36,
+        90
+      ],
+      "r2_metric": [
+        49,
+        90
+      ],
+      "r2_value": [
+        27,
+        90
+      ],
+      "r2_reserve": [
+        90,
+        90
+      ],
+      "r2_actions": [
+        14,
+        90
+      ],
+      "r2_claims": [
+        12,
+        90
+      ],
+      "r2_ledger": [
+        14,
+        90
+      ],
+      "active_wrong_action": [
+        0,
+        0
+      ],
+      "active_wrong_any": [
+        9,
+        120
+      ],
+      "changed_invariant": [
+        9,
+        120
+      ],
+      "delta_match": [
+        0,
+        17
+      ],
+      "empty1": [
+        8,
+        90
+      ],
+      "empty2": [
+        4,
+        90
+      ],
+      "missed_update": [
+        34,
+        50
+      ],
+      "overclaim": [
+        50,
+        95
+      ],
+      "r2_known_not_unknown": [
+        140,
+        175
+      ],
+      "r2_unknown": [
+        45,
+        95
+      ],
+      "retain_action_wrong": [
+        0,
+        0
+      ],
+      "retain_metric_wrong": [
+        9,
+        30
+      ],
+      "retain_reserve_wrong": [
+        0,
+        90
+      ],
+      "wrong_revision": [
+        4,
+        50
+      ]
+    },
+    {
+      "model": "8B",
+      "condition": "C0",
+      "budget": 0,
+      "pairs": 90,
+      "r2_joint": [
+        0,
+        90
+      ],
+      "r1_exact": [
+        0,
+        90
+      ],
+      "r1_metric": [
+        48,
+        90
+      ],
+      "r1_value": [
+        10,
+        90
+      ],
+      "r1_reserve": [
+        90,
+        90
+      ],
+      "r1_actions": [
+        0,
+        90
+      ],
+      "r1_evidence": [
+        0,
+        90
+      ],
+      "r2_metric": [
+        40,
+        90
+      ],
+      "r2_value": [
+        18,
+        90
+      ],
+      "r2_reserve": [
+        90,
+        90
+      ],
+      "r2_actions": [
+        0,
+        90
+      ],
+      "r2_claims": [
+        16,
+        90
+      ],
+      "r2_ledger": [
+        5,
+        90
+      ],
+      "active_wrong_action": [
+        0,
+        0
+      ],
+      "active_wrong_any": [
+        0,
+        111
+      ],
+      "changed_invariant": [
+        0,
+        111
+      ],
+      "delta_match": [
+        0,
+        21
+      ],
+      "empty1": [
+        90,
+        90
+      ],
+      "empty2": [
+        90,
+        90
+      ],
+      "missed_update": [
+        35,
+        37
+      ],
+      "overclaim": [
+        34,
+        95
+      ],
+      "r2_known_not_unknown": [
+        108,
+        175
+      ],
+      "r2_unknown": [
+        61,
+        95
+      ],
+      "retain_action_wrong": [
+        0,
+        0
+      ],
+      "retain_metric_wrong": [
+        0,
+        21
+      ],
+      "retain_reserve_wrong": [
+        0,
+        90
+      ],
+      "wrong_revision": [
+        0,
+        37
+      ]
+    },
+    {
+      "model": "8B",
+      "condition": "C0",
+      "budget": 1024,
+      "pairs": 90,
+      "r2_joint": [
+        0,
+        90
+      ],
+      "r1_exact": [
+        0,
+        90
+      ],
+      "r1_metric": [
+        47,
+        90
+      ],
+      "r1_value": [
+        4,
+        90
+      ],
+      "r1_reserve": [
+        90,
+        90
+      ],
+      "r1_actions": [
+        0,
+        90
+      ],
+      "r1_evidence": [
+        0,
+        90
+      ],
+      "r2_metric": [
+        42,
+        90
+      ],
+      "r2_value": [
+        10,
+        90
+      ],
+      "r2_reserve": [
+        90,
+        90
+      ],
+      "r2_actions": [
+        0,
+        90
+      ],
+      "r2_claims": [
+        11,
+        90
+      ],
+      "r2_ledger": [
+        13,
+        90
+      ],
+      "active_wrong_action": [
+        0,
+        0
+      ],
+      "active_wrong_any": [
+        1,
+        113
+      ],
+      "changed_invariant": [
+        1,
+        113
+      ],
+      "delta_match": [
+        0,
+        21
+      ],
+      "empty1": [
+        90,
+        90
+      ],
+      "empty2": [
+        90,
+        90
+      ],
+      "missed_update": [
+        27,
+        28
+      ],
+      "overclaim": [
+        37,
+        95
+      ],
+      "r2_known_not_unknown": [
+        113,
+        175
+      ],
+      "r2_unknown": [
+        58,
+        95
+      ],
+      "retain_action_wrong": [
+        0,
+        0
+      ],
+      "retain_metric_wrong": [
+        1,
+        23
+      ],
+      "retain_reserve_wrong": [
+        0,
+        90
+      ],
+      "wrong_revision": [
+        0,
+        28
+      ]
+    }
+  ]
+}

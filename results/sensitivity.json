@@ -1,0 +1,360 @@
+{
+  "32B": {
+    "leave_one_id_out_delta_pp_range": {
+      "full_record": [
+        -26.25,
+        -21.25
+      ],
+      "label": [
+        22.5,
+        27.5
+      ]
+    },
+    "one_input_per_id": {
+      "base_ids": 37,
+      "both_strict_directions": {
+        "count": 4394845077504,
+        "fraction": 0.9992720782756805
+      },
+      "fewer_correct_records": {
+        "count": 4398046511104,
+        "fraction": 1.0
+      },
+      "full_record": {
+        "max_delta_hits": -3,
+        "mean_delta_pp": -25.675675675675677,
+        "min_delta_hits": -15
+      },
+      "label": {
+        "max_delta_hits": 20,
+        "mean_delta_pp": 23.64864864864865,
+        "min_delta_hits": -4
+      },
+      "more_correct_labels": {
+        "count": 4394845077504,
+        "fraction": 0.9992720782756805
+      },
+      "selections": 4398046511104
+    },
+    "one_input_per_unshared_id": {
+      "base_ids": 32,
+      "both_strict_directions": {
+        "count": 4287889408,
+        "fraction": 0.99835205078125
+      },
+      "fewer_correct_records": {
+        "count": 4294967296,
+        "fraction": 1.0
+      },
+      "full_record": {
+        "max_delta_hits": -5,
+        "mean_delta_pp": -28.125,
+        "min_delta_hits": -13
+      },
+      "label": {
+        "max_delta_hits": 16,
+        "mean_delta_pp": 21.875,
+        "min_delta_hits": -2
+      },
+      "more_correct_labels": {
+        "count": 4287889408,
+        "fraction": 0.99835205078125
+      },
+      "selections": 4294967296
+    },
+    "subsets": {
+      "all": {
+        "base_ids": 37,
+        "full_record": {
+          "F1": 27,
+          "F3": 7,
+          "delta_pp": -23.80952380952381
+        },
+        "inputs": 84,
+        "label": {
+          "F1": 43,
+          "F3": 64,
+          "delta_pp": 25.0
+        }
+      },
+      "drop_shared_ids": {
+        "base_ids": 32,
+        "full_record": {
+          "F1": 23,
+          "F3": 5,
+          "delta_pp": -28.125
+        },
+        "inputs": 64,
+        "label": {
+          "F1": 35,
+          "F3": 49,
+          "delta_pp": 21.875
+        }
+      },
+      "drop_shared_ids_side_0": {
+        "base_ids": 32,
+        "full_record": {
+          "F1": 11,
+          "F3": 3,
+          "delta_pp": -25.0
+        },
+        "inputs": 32,
+        "label": {
+          "F1": 17,
+          "F3": 25,
+          "delta_pp": 25.0
+        }
+      },
+      "drop_shared_ids_side_1": {
+        "base_ids": 32,
+        "full_record": {
+          "F1": 12,
+          "F3": 2,
+          "delta_pp": -31.25
+        },
+        "inputs": 32,
+        "label": {
+          "F1": 18,
+          "F3": 24,
+          "delta_pp": 18.75
+        }
+      },
+      "side_0": {
+        "base_ids": 37,
+        "full_record": {
+          "F1": 13,
+          "F3": 4,
+          "delta_pp": -21.428571428571427
+        },
+        "inputs": 42,
+        "label": {
+          "F1": 21,
+          "F3": 34,
+          "delta_pp": 30.952380952380953
+        }
+      },
+      "side_1": {
+        "base_ids": 37,
+        "full_record": {
+          "F1": 14,
+          "F3": 3,
+          "delta_pp": -26.19047619047619
+        },
+        "inputs": 42,
+        "label": {
+          "F1": 22,
+          "F3": 30,
+          "delta_pp": 19.047619047619047
+        }
+      },
+      "task_B": {
+        "base_ids": 24,
+        "full_record": {
+          "F1": 15,
+          "F3": 3,
+          "delta_pp": -25.0
+        },
+        "inputs": 48,
+        "label": {
+          "F1": 23,
+          "F3": 32,
+          "delta_pp": 18.75
+        }
+      },
+      "task_C": {
+        "base_ids": 18,
+        "full_record": {
+          "F1": 12,
+          "F3": 4,
+          "delta_pp": -22.22222222222222
+        },
+        "inputs": 36,
+        "label": {
+          "F1": 20,
+          "F3": 32,
+          "delta_pp": 33.333333333333336
+        }
+      }
+    }
+  },
+  "8B": {
+    "leave_one_id_out_delta_pp_range": {
+      "full_record": [
+        -19.51219512195122,
+        -15.853658536585366
+      ],
+      "label": [
+        1.2195121951219512,
+        6.25
+      ]
+    },
+    "one_input_per_id": {
+      "base_ids": 37,
+      "both_strict_directions": {
+        "count": 2870430662656,
+        "fraction": 0.6526603698730469
+      },
+      "fewer_correct_records": {
+        "count": 4398046511104,
+        "fraction": 1.0
+      },
+      "full_record": {
+        "max_delta_hits": -1,
+        "mean_delta_pp": -18.243243243243242,
+        "min_delta_hits": -13
+      },
+      "label": {
+        "max_delta_hits": 12,
+        "mean_delta_pp": 4.054054054054054,
+        "min_delta_hits": -8
+      },
+      "more_correct_labels": {
+        "count": 2870430662656,
+        "fraction": 0.6526603698730469
+      },
+      "selections": 4398046511104
+    },
+    "one_input_per_unshared_id": {
+      "base_ids": 32,
+      "both_strict_directions": {
+        "count": 2977955840,
+        "fraction": 0.693359375
+      },
+      "fewer_correct_records": {
+        "count": 4294967296,
+        "fraction": 1.0
+      },
+      "full_record": {
+        "max_delta_hits": -1,
+        "mean_delta_pp": -18.75,
+        "min_delta_hits": -11
+      },
+      "label": {
+        "max_delta_hits": 8,
+        "mean_delta_pp": 4.6875,
+        "min_delta_hits": -5
+      },
+      "more_correct_labels": {
+        "count": 2977955840,
+        "fraction": 0.693359375
+      },
+      "selections": 4294967296
+    },
+    "subsets": {
+      "all": {
+        "base_ids": 37,
+        "full_record": {
+          "F1": 19,
+          "F3": 4,
+          "delta_pp": -17.857142857142858
+        },
+        "inputs": 84,
+        "label": {
+          "F1": 51,
+          "F3": 54,
+          "delta_pp": 3.5714285714285716
+        }
+      },
+      "drop_shared_ids": {
+        "base_ids": 32,
+        "full_record": {
+          "F1": 16,
+          "F3": 4,
+          "delta_pp": -18.75
+        },
+        "inputs": 64,
+        "label": {
+          "F1": 40,
+          "F3": 43,
+          "delta_pp": 4.6875
+        }
+      },
+      "drop_shared_ids_side_0": {
+        "base_ids": 32,
+        "full_record": {
+          "F1": 9,
+          "F3": 1,
+          "delta_pp": -25.0
+        },
+        "inputs": 32,
+        "label": {
+          "F1": 20,
+          "F3": 21,
+          "delta_pp": 3.125
+        }
+      },
+      "drop_shared_ids_side_1": {
+        "base_ids": 32,
+        "full_record": {
+          "F1": 7,
+          "F3": 3,
+          "delta_pp": -12.5
+        },
+        "inputs": 32,
+        "label": {
+          "F1": 20,
+          "F3": 22,
+          "delta_pp": 6.25
+        }
+      },
+      "side_0": {
+        "base_ids": 37,
+        "full_record": {
+          "F1": 10,
+          "F3": 1,
+          "delta_pp": -21.428571428571427
+        },
+        "inputs": 42,
+        "label": {
+          "F1": 24,
+          "F3": 28,
+          "delta_pp": 9.523809523809524
+        }
+      },
+      "side_1": {
+        "base_ids": 37,
+        "full_record": {
+          "F1": 9,
+          "F3": 3,
+          "delta_pp": -14.285714285714286
+        },
+        "inputs": 42,
+        "label": {
+          "F1": 27,
+          "F3": 26,
+          "delta_pp": -2.380952380952381
+        }
+      },
+      "task_B": {
+        "base_ids": 24,
+        "full_record": {
+          "F1": 11,
+          "F3": 1,
+          "delta_pp": -20.833333333333332
+        },
+        "inputs": 48,
+        "label": {
+          "F1": 29,
+          "F3": 25,
+          "delta_pp": -8.333333333333334
+        }
+      },
+      "task_C": {
+        "base_ids": 18,
+        "full_record": {
+          "F1": 8,
+          "F3": 3,
+          "delta_pp": -13.88888888888889
+        },
+        "inputs": 36,
+        "label": {
+          "F1": 22,
+          "F3": 29,
+          "delta_pp": 19.444444444444443
+        }
+      }
+    }
+  },
+  "comparison": "F3 minus F1",
+  "interpretation": "Exploratory sensitivity to input selection within observed base IDs. Subsets overlap. Fractions are not p-values, confidence levels, or probabilities of replication on new data."
+}
