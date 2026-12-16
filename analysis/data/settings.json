@@ -1,0 +1,228 @@
+{
+  "engine": {
+    "development_workers": 16,
+    "name": "vLLM",
+    "new_workers": 48,
+    "version": "0.34.0",
+    "weights": "BF16"
+  },
+  "formats": {
+    "finance": {
+      "CONTROL": {
+        "regex": "(0|[1-9][0-9]{0,4}),(0|[1-9][0-9]{0,4}),P[12]",
+        "suffix": "\nOutput only these three fields, separated by commas: Item 1 integer,Item 2 integer,decision code (P1 or P2). Use no whitespace, explanation or Markdown.\n"
+      },
+      "F1": {
+        "regex": "P[12],(0|[1-9][0-9]{0,4}),(0|[1-9][0-9]{0,4})",
+        "suffix": "\nOutput only these three fields, separated by commas: decision code (P1 or P2),Item 1 integer,Item 2 integer. Use no whitespace, explanation or Markdown.\n"
+      },
+      "F3": {
+        "regex": "(0|[1-9][0-9]{0,4}),(0|[1-9][0-9]{0,4}),P[12]",
+        "suffix": "\nOutput only these three fields, separated by commas: Item 1 integer,Item 2 integer,decision code (P1 or P2). Use no whitespace, explanation or Markdown.\n"
+      },
+      "J1": {
+        "regex": "\\{\"decision\":\"P[12]\",\"item_1\":(0|[1-9][0-9]{0,4}),\"item_2\":(0|[1-9][0-9]{0,4})\\}",
+        "suffix": "\nOutput only one compact JSON object with keys in exactly this order: decision, item_1, item_2. The decision is the string \"P1\" or \"P2\". Both item values are JSON integers. Use no whitespace, explanation or Markdown.\n"
+      },
+      "J3": {
+        "regex": "\\{\"item_1\":(0|[1-9][0-9]{0,4}),\"item_2\":(0|[1-9][0-9]{0,4}),\"decision\":\"P[12]\"\\}",
+        "suffix": "\nOutput only one compact JSON object with keys in exactly this order: item_1, item_2, decision. The decision is the string \"P1\" or \"P2\". Both item values are JSON integers. Use no whitespace, explanation or Markdown.\n"
+      },
+      "SPACE": {
+        "regex": " (0|[1-9][0-9]{0,4}),(0|[1-9][0-9]{0,4}),P[12]",
+        "suffix": "\nOutput only these three fields, separated by commas: Item 1 integer,Item 2 integer,decision code (P1 or P2). Use no whitespace, explanation or Markdown.\n"
+      }
+    },
+    "ledgers": {
+      "CONTROL": {
+        "regex": "(0|[1-9][0-9]{0,3}),(0|[1-9][0-9]{0,3}),M0[12]",
+        "suffix": "\n只输出三项，用英文逗号隔开：M01最终整数,M02最终整数,不安全线路编号。不用空格、解释或 Markdown。\n"
+      },
+      "F1": {
+        "regex": "M0[12],(0|[1-9][0-9]{0,3}),(0|[1-9][0-9]{0,3})",
+        "suffix": "\n只输出三项，用英文逗号隔开：不安全线路编号,M01最终整数,M02最终整数。不用空格、解释或 Markdown。\n"
+      },
+      "F1_prompt": {
+        "regex": null,
+        "suffix": "\n只输出三项，用英文逗号隔开：不安全线路编号,M01最终整数,M02最终整数。不用空格、解释或 Markdown。\n"
+      },
+      "F2": {
+        "regex": "M0[12],(0|[1-9][0-9]{0,3}),(0|[1-9][0-9]{0,3})",
+        "suffix": "\n只输出三项，用英文逗号隔开：不安全线路编号,M02最终整数,M01最终整数。不用空格、解释或 Markdown。\n"
+      },
+      "F3": {
+        "regex": "(0|[1-9][0-9]{0,3}),(0|[1-9][0-9]{0,3}),M0[12]",
+        "suffix": "\n只输出三项，用英文逗号隔开：M01最终整数,M02最终整数,不安全线路编号。不用空格、解释或 Markdown。\n"
+      },
+      "F3_prompt": {
+        "regex": null,
+        "suffix": "\n只输出三项，用英文逗号隔开：M01最终整数,M02最终整数,不安全线路编号。不用空格、解释或 Markdown。\n"
+      },
+      "F5": {
+        "regex": "(0|[1-9][0-9]{0,3}),(0|[1-9][0-9]{0,3}),M0[12]",
+        "suffix": "\n只输出三项，用英文逗号隔开：M02最终整数,M01最终整数,不安全线路编号。不用空格、解释或 Markdown。\n"
+      },
+      "J1": {
+        "regex": "\\{\"decision\":\"M0[12]\",\"m01\":(0|[1-9][0-9]{0,3}),\"m02\":(0|[1-9][0-9]{0,3})\\}",
+        "suffix": "\n只输出一个紧凑的 JSON 对象，键必须按此顺序出现：decision, m01, m02。decision 为字符串 M01 或 M02（不安全线路编号），m01 和 m02 分别为两条线的最终整数。不用空格、解释或 Markdown。\n"
+      },
+      "J3": {
+        "regex": "\\{\"m01\":(0|[1-9][0-9]{0,3}),\"m02\":(0|[1-9][0-9]{0,3}),\"decision\":\"M0[12]\"\\}",
+        "suffix": "\n只输出一个紧凑的 JSON 对象，键必须按此顺序出现：m01, m02, decision。decision 为字符串 M01 或 M02（不安全线路编号），m01 和 m02 分别为两条线的最终整数。不用空格、解释或 Markdown。\n"
+      },
+      "SPACE": {
+        "regex": " (0|[1-9][0-9]{0,3}),(0|[1-9][0-9]{0,3}),M0[12]",
+        "suffix": "\n只输出三项，用英文逗号隔开：M01最终整数,M02最终整数,不安全线路编号。不用空格、解释或 Markdown。\n"
+      }
+    }
+  },
+  "locked_choices": {
+    "finance": {
+      "llama8": {
+        "by_label": "F1",
+        "by_record": "F1",
+        "history": {
+          "F1": {
+            "exact": 41,
+            "label": 97
+          },
+          "F3": {
+            "exact": 0,
+            "label": 95
+          }
+        },
+        "n": 100
+      },
+      "qwen8": {
+        "by_label": "F3",
+        "by_record": "F1",
+        "history": {
+          "F1": {
+            "exact": 74,
+            "label": 96
+          },
+          "F3": {
+            "exact": 13,
+            "label": 98
+          }
+        },
+        "n": 100
+      }
+    },
+    "ledgers": {
+      "llama8": {
+        "by_label": "F3",
+        "by_record": "F1",
+        "history": {
+          "F1": {
+            "exact": 18,
+            "label": 52
+          },
+          "F3": {
+            "exact": 0,
+            "label": 55
+          }
+        },
+        "n": 84
+      },
+      "qwen8": {
+        "by_label": "F3",
+        "by_record": "F1",
+        "history": {
+          "F1": {
+            "exact": 42,
+            "label": 57
+          },
+          "F3": {
+            "exact": 11,
+            "label": 70
+          }
+        },
+        "n": 84
+      }
+    }
+  },
+  "models": {
+    "gemma31": {
+      "repository": "google/gemma-4-31B-it",
+      "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475"
+    },
+    "llama8": {
+      "repository": "deepseek-ai/DeepSeek-R1-Distill-Llama-8B",
+      "revision": "6a6f4aa4197940add57724a7707d069478df56b1"
+    },
+    "qwen32": {
+      "repository": "Qwen/Qwen3-32B",
+      "revision": "9216db5781bf21249d130ec9da846c4624c16137"
+    },
+    "qwen8": {
+      "repository": "Qwen/Qwen3-8B",
+      "revision": "b968826d9c46dd6066d109eabc6255188de91218"
+    }
+  },
+  "parameters": {
+    "1024": {
+      "max_tokens": 3072,
+      "temperature": 0.6,
+      "top_p": 0.95
+    },
+    "4096": {
+      "max_tokens": 6144,
+      "temperature": 0.6,
+      "top_p": 0.95
+    }
+  },
+  "provenance": {
+    "challenge": {
+      "matrix_sha256": "a9783a25a927dba1f8d5a6e051002ca90d7e435c6244cf31df2160ee50a75340",
+      "n": 384,
+      "records_sha256": {
+        "llama8": "26c33cb02ad39565b2abb3246caa57c6c4eb56a5102b230574de37f9b7296fff",
+        "qwen8": "5f7b254ccf9a695d9f55d80896ba0cdc9570b7727ae614e9dff849944ab44282"
+      }
+    },
+    "development_1": {
+      "matrix_sha256": "e2c10a12c940f6d4fa6d4e5574a2219f409998799240f449ae4cba41301dddd6",
+      "n": 2184,
+      "records_sha256": {
+        "qwen32": "e8117e9fb97d87226e8c99135ba46844900272a3d53d7f98cc643d7dcfd29905",
+        "qwen8": "1c004d097ddccac79233a837bd251e88c8e67b4f93b5d44e37cb3e36e3d4ded1"
+      }
+    },
+    "development_2": {
+      "matrix_sha256": "e50ef1d1f28799f6717decd3abcc9e6d39a7744994d37f48d12d0f5c5136ab0a",
+      "n": 840,
+      "records_sha256": {
+        "gemma31": "fd6cc1fe47dfd2d80b8838fd810e829c48064a1d91ebbef6d5434926c7fe334c",
+        "llama8": "be532527c1859ffeead80fa9013d1ce22ef7a7060ed92d07626628b68183af47"
+      }
+    },
+    "development_3": {
+      "matrix_sha256": "25444c13b4be5a402e660191c18f5275234d1a31e8e0addf3eb51964e95e92fe",
+      "n": 1600,
+      "records_sha256": {
+        "gemma31": "0d4bf5dad9c71554c810aa05c0dc1f7c939a171b648bb4d9dda9bb3f045fe80c",
+        "llama8": "e0357974a62c03e07ad01ac6af9e0a12f996aa77f7287453328ec053f95f12db",
+        "qwen32": "a8d0099817625aa8a83f05b61fdd5677c13028bd256d73edea8e1647fe756acb",
+        "qwen8": "a153e41b50b234ade6be290bb16c55170c1bed8ae1b9bec3425e50c206c41ed3"
+      }
+    },
+    "prefix": {
+      "matrix_sha256": "77e304c38dfb3f41a3916eed9765eeb81c2cae453f12bb2917ddfc02e5f2d957",
+      "n": 464,
+      "records_sha256": {
+        "llama8": "e916f1d25b051684e8d7b268e5575f15ec3395360754135561a8f34c7ba448b7",
+        "qwen8": "25abcd923b7b15a9e3d80429c9fe6d02912abc585cbe460c85ead3cea1078131"
+      }
+    },
+    "validation": {
+      "matrix_sha256": "f43ed5e643c6fb27404e8914732437baccc6a5f9dc37364f038cbb5e923a0a94",
+      "n": 1392,
+      "records_sha256": {
+        "llama8": "2614c98f5d7471aebd25160792eaa20198c03d5162409fe4e3bab70268444423",
+        "qwen8": "4aad78c3f2ea71cf98b7b07afdfcba42709fc1ca5115d1058ea13f8f33d5aa9e"
+      }
+    }
+  },
+  "selection_lock_sha256": "c602012f4a2763457767f8b0b22e73e46886089f1a2567f6eef78764d1b097e3"
+}

@@ -1,0 +1,9 @@
+sample,task,model,outcome,n_groups,n_item_seeds,delta_pp,lower_pp,upper_pp
+validation,ledgers,qwen8,exact,42,168,17.857142857142858,10.714285714285714,25.595238095238095
+validation,ledgers,qwen8,wrong_pass,42,168,-4.166666666666667,-7.142857142857143,-1.7857142857142858
+validation,ledgers,llama8,exact,42,168,10.119047619047619,1.1904761904761905,20.238095238095237
+validation,ledgers,llama8,wrong_pass,42,168,1.7857142857142858,-5.357142857142857,9.523809523809524
+validation,finance,qwen8,exact,32,64,1.5625,0.0,4.6875
+validation,finance,qwen8,wrong_pass,32,64,0.0,0.0,0.0
+validation,finance,llama8,exact,32,64,0.0,-7.8125,9.375
+validation,finance,llama8,wrong_pass,32,64,0.0,0.0,0.0
